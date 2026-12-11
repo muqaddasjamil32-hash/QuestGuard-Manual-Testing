@@ -1,5 +1,5 @@
 # QuestGuard-Manual-Testing
-Manual Functional Testing Project – SauceDemo | SkillMe Software Quality Internship Week 
+Manual Functional Testing Project – SauceDemo | SkillMe Software Quality Internship Week 1
 
 ## Project Overview
 This project demonstrates manual functional testing of the SauceDemo web application as part of my SkillMe Software Quality Internship – Week 1.
